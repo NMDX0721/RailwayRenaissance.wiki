@@ -1,63 +1,51 @@
-# 铁路复兴：沙能冲击 Wiki — 中文主页
+# Railway Renaissance: Sand Energy Impact — Wiki
 
-[[File:laochen_normal.png|left|80px|老陈]]　[[File:lin_biaohan_normal.png|left|100px|林彪悍]]
+> **English** home page. For Chinese, see [Home (中文)](Home).
 
-《**铁路复兴：沙能冲击**》是一个 2076 年沙能时代背景的铁路经营 × 视觉小说游戏。
-这里收录了这个世界的全部设定与角色档案。
+## 🔴 Characters
 
-> **English** → 见 [Home (English)](Home-EN) · **中文** → 本页
+**Main Characters**
+- **[Lin Biaohan](Lin-Biaohan)** — Protagonist · 25 · Kim Il Sung University graduate student
+- **[Old Chen (Chen Shouzheng)](Old-Chen)** — Last stationmaster · Mentor · 68
+- **[Suiyue](Suiyue)** — AI prototype aboard Car 0721 · Slept for 23 years
+- **[Zhou Dingming](Zhou-Dingming)** — USET CEO · Former dispatcher · 48
+- **[Zhao Tieshan](Zhao-Tieshan)** — Railway inspector
+- **[Chen Henian](Chen-Henian)** — Mayor of Wufeng
+- **[Grandfather Lin Han](Lin-Han)** — Deceased stationmaster
 
----
+**Wufeng Station Crew**
+- [Zhang Gong](Zhang-Gong) — Retired mechanic · Repair Lv.5
+- [Li Ayi](Li-Ayi) — Community volunteer · Service
+- [Zhao Shifu](Zhao-Shifu) — Retired railway engineer · Management Lv.4
+- [Xiao Fang](Xiao-Fang) — Volunteer · High potential
 
-## 🔴 角色图鉴
+## 🏢 Factions
 
-**「铁路复兴」的众人**
+- [USET (United Sand Energy Technology)](USET) — The sky-dominating monopoly
+- [Iron Dragon Project](Iron-Dragon-Project) — USET's dark side · Railway acquisition
+- [Baekdu Mountain Power Corporation](Baekdu-Mountain-Power) — DPRK holding entity
+- [International Railway Heritage Foundation](Railway-Heritage-Foundation) — Iron Dragon's public mask
 
-- **[林彪悍](林彪悍)** — 主角 · 金日成综合大学研究生 · 25岁
-- **[老陈（陈守正）](老陈（陈守正）)** — 末代站长 · 导师 · 68岁
-- **[岁月](岁月)** — 0721号飞车AI · 沉睡23年的强AI
-- **[周鼎铭](周鼎铭)** — USET会社长 · 前铁路调度员 · 48岁
-- **[赵铁山](赵铁山)** — 铁路监督员
-- **[陈鹤年](陈鹤年)** — 雾峰市长
-- **[林悍（爷爷）](林悍（爷爷）)** — 雾峰村末代站长 · 已故
+## 🗺️ Locations
 
-**雾峰村站务团队**
+- [Wufeng Village](Wufeng-Village) · [Black Gold Ridge](Black-Gold-Ridge) · [Clear Stream Town](Clear-Stream-Town) · [Cloud Ferry Port](Cloud-Ferry-Port) · [White Egret Islet](White-Egret-Islet) · [Maple Forest Crossing](Maple-Forest-Crossing) · [Sea View Harbor](Sea-View-Harbor)
 
-- **[张工](张工)** — 退休机械师 · 维修5级
-- **[李阿姨](李阿姨)** — 社区热心居民 · 服务
-- **[赵师傅](赵师傅)** — 退休铁路工程师 · 管理4级
-- **[小芳](小芳)** — 志愿者 · 潜力股
+## 🌍 Lore
 
-## 🏢 势力与组织
+- [Sand Energy Technology](Sand-Energy-Technology) · [Sand Standard Currency](Sand-Standard-Currency) · [The Great Railway Abandonment](Great-Railway-Abandonment) · [Five Trendlines](Five-Trendlines) · [Timeline](Timeline)
 
-- **[USET 联合沙能科技](USET（联合沙能科技）)** — 统治天空的垄断企业
-- **[铁龙计划](铁龙计划)** — USET 的暗面 · 铁路收购
-- **[白头山动力总会社](白头山动力总会社)** — 朝方控股实体
-- **[国际铁路遗产保护基金会](国际铁路遗产保护基金会)** — 铁龙的公开面具
+## 🚂 Vehicles
 
-## 🗺️ 城市图鉴
+- [Sand Flying Pig 0721](Sand-Flying-Pig-0721) · [NF-5 Gengniu](NF-5-Gengniu) · [Sand Donkey](Sand-Donkey)
 
-- [雾峰村](雾峰村) · [乌金岭](乌金岭) · [青溪镇](青溪镇) · [云渡港](云渡港)
-- [白鹭洲](白鹭洲) · [枫林渡](枫林渡) · [望海港](望海港)
+## 🎮 Systems
 
-## 🌍 世界百科
+- [Sand Standard Economy Core](Sand-Standard-Economy) · [Chollima Genesis Core](Chollima-Genesis-Core) · [Suiyue Narrative Engine](Suiyue-Narrative-Engine) · [Seonmin Personnel System](Seonmin-Personnel-System) · [Iron Dragon Competition System](Iron-Dragon-Competition)
 
-- [沙能技术](沙能技术) · [沙本位制](沙本位制) · [铁路大废线](铁路大废线)
-- [《铁路委托运营条例》](《铁路委托运营条例》) · [五条趋势线](五条趋势线) · [时间线](时间线)
+## 📖 Story
 
-## 🚂 载具图鉴
-
-- [沙子飞猪号](沙子飞猪号) · [NF-5 耕牛](NF-5-耕牛) · [沙驴号](沙驴号)
-
-## 🎮 系统设定
-
-- [沙本位经济核](沙本位经济核) · [千里马创世核](千里马创世核)
-- [岁月叙事引擎](岁月叙事引擎) · [先民人事系统](先民人事系统) · [铁龙竞争系统](铁龙竞争系统)
-
-## 📖 剧情档案
-
-- [序章：归乡](序章-归乡) · [大学篇](大学篇) · [旅途篇](旅途篇) · [雾峰篇](雾峰篇)
+- [Prologue: Homecoming](Prologue-Homecoming)
 
 ---
 
-*Railway Renaissance Wiki — 中文版*
+*Railway Renaissance Wiki — English*
