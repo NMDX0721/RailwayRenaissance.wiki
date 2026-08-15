@@ -1,4 +1,4 @@
-{| class="wikitable infobox" style="float:right; clear:right; margin-left:10px; width:300px"
+﻿{| class="wikitable infobox" style="float:right; clear:right; margin-left:10px; width:300px"
 |-
 ! colspan="2" style="background:#FFB6C1; color:white; text-align:center" | 🩷 Li Ayi
 |-
@@ -29,4 +29,4 @@
 
 ---
 
-*[Back to Character Index](Home-EN)*
+*[Back to Home](Home)*

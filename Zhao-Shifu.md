@@ -1,4 +1,4 @@
-{| class="wikitable infobox" style="float:right; clear:right; margin-left:10px; width:300px"
+﻿{| class="wikitable infobox" style="float:right; clear:right; margin-left:10px; width:300px"
 |-
 ! colspan="2" style="background:#4B5320; color:white; text-align:center" | 🟢 Zhao Shifu
 |-
@@ -30,4 +30,4 @@
 
 ---
 
-*[Back to Character Index](Home-EN)*
+*[Back to Home](Home)*
