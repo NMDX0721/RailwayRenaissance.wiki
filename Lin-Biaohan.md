@@ -1,4 +1,4 @@
-[[File:林彪悍_立绘.png|thumb|right|300px|Lin Biaohan]]
+[[File:images/林彪悍_主视觉.png|thumb|right|300px|Lin Biaohan]]
 
 {| class="wikitable infobox" style="float:right; clear:right; margin-left:10px; width:300px"
 |-

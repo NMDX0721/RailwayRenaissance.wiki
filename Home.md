@@ -1,6 +1,6 @@
 # Railway Renaissance: Sand Energy Impact — Wiki
 
-> **English** home page. For Chinese, see [Home (中文)](Home).
+> **English** home page. For Chinese, see [Home (中文)](Home-中文).
 
 ## 🔴 Characters
 
