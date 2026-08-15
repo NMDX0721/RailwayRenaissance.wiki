@@ -1,4 +1,4 @@
-<img src="images/老陈_主视觉.png" width="300" style="float:right; margin-left:10px" alt="Old Chen">
+<img src="images/chen_portrait.png" width="300" style="float:right; margin-left:10px" alt="Old Chen">
 
 {| class="wikitable infobox" style="float:right; clear:right; margin-left:10px; width:300px"
 |-

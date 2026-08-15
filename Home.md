@@ -1,6 +1,10 @@
-# Railway Renaissance: Sand Energy Impact — Wiki
+# Railway Renaissance: Sand Energy Impact
 
-> **English** home page. For Chinese, see [Home (中文)](Home-中文).
+<img src="images/lab.jpg" width="100%" alt="Laboratory of Intelligent Dispatch Systems">
+
+*The Origin of Every Miracle — Laboratory of Intelligent Dispatch Systems, Kim Il Sung University, April 18, 2076.*
+
+> **English** home page. For Chinese, see [中文维基](中文维基).
 
 ## 🔴 Characters
 
