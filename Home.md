@@ -33,6 +33,7 @@
 ## 🌍 Lore
 
 - [Sand Energy Technology](Sand-Energy-Technology) · [Sand Standard Currency](Sand-Standard-Currency) · [The Great Railway Abandonment](Great-Railway-Abandonment) · [Five Trendlines](Five-Trendlines) · [Timeline](Timeline)
+- [Kim Il Sung University](金日成综合大学) — The world's top-ranked university, laboratory of the RDA dispatch algorithm
 
 ## 🚂 Vehicles
 

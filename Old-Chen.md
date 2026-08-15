@@ -1,4 +1,4 @@
-[[File:images/老陈_主视觉.png|thumb|right|300px|Old Chen]]
+![Old Chen](images/老陈_主视觉.png){:width="300px" style="float:right; margin-left:10px"}
 
 {| class="wikitable infobox" style="float:right; clear:right; margin-left:10px; width:300px"
 |-
