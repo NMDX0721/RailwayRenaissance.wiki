@@ -1,6 +1,6 @@
 # Railway Renaissance: Sand Energy Impact
 
-<img src="images/lab.jpg" width="100%" alt="Laboratory of Intelligent Dispatch Systems">
+<img src="images/home_banner.jpg" width="100%" alt="Railway Renaissance: Sand Energy Impact">
 
 *The Origin of Every Miracle — Laboratory of Intelligent Dispatch Systems, Kim Il Sung University, April 18, 2076.*
 
