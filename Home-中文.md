@@ -1,6 +1,6 @@
 # 铁路复兴：沙能冲击 Wiki — 中文主页
 
-![老陈](images/laochen_normal.png)　![林彪悍](images/lin_biaohan_normal.png)
+<img src="images/laochen_normal.png" width="80" alt="老陈">　<img src="images/lin_biaohan_normal.png" width="80" alt="林彪悍">
 
 《**铁路复兴：沙能冲击**》是一个 2076 年沙能时代背景的铁路经营 × 视觉小说游戏。
 这里收录了这个世界的全部设定与角色档案。

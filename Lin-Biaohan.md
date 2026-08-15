@@ -1,4 +1,4 @@
-![Lin Biaohan](images/林彪悍_主视觉.png)
+<img src="images/林彪悍_主视觉.png" width="300" style="float:right; margin-left:10px" alt="Lin Biaohan">
 
 {| class="wikitable infobox" style="float:right; clear:right; margin-left:10px; width:300px"
 |-
